@@ -3,7 +3,7 @@ The [Computational Geometry group at Tufts University](http://www.cs.tufts.edu/r
 [Motivation: UV light, link studies, need to be energy efficient, ...]
 
 ## How to Run
-[link to page]
+[summary, link to page]
 
 ## Preprocessing
 [summary, link to page]
