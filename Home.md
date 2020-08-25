@@ -5,8 +5,8 @@ The [Computational Geometry group at Tufts University](http://www.cs.tufts.edu/r
 ## How to Run
 [summary, link to page]
 
-## Preprocessing
-[summary, link to page]
+## [[Preprocessing]]
+[summary]
 
 ## Algorithm
 [summary, link to page]
