@@ -32,7 +32,7 @@ AVOID_UNKNOWN_REGIONS    Whether or not treat "unknown" pixels as "occupied"
 ```
 
 The remaining parameters are used to select an algorithm to solve the problem.
-The [[algorithm documentation||Algorithm]] describes the general approach and
+The [[algorithm documentation|Algorithm]] describes the general approach and
 a few recommended configurations.
 ```
 naive_solution          If True, the naive algorithm will be applied
