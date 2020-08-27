@@ -7,7 +7,7 @@ The [Computational Geometry group at Tufts University](http://www.cs.tufts.edu/r
 Modify the parameters in main.py, then run `python main.py`
 
 **[[Preprocessing]]**:
-The input LiDAR scan is converted into two polygons, the "room" region and the "guard" region.
+The input LiDAR scan is converted into the "room" region and the "guard" region.
 
 **[[Algorithm]]**:
 [TODO: summary]
