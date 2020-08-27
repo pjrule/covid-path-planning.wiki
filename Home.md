@@ -1,15 +1,16 @@
 The [Computational Geometry group at Tufts University](http://www.cs.tufts.edu/r/geometry/) is investigating robotic path planning for irradiation of dormitories used to house COVID patients.
 
-[Motivation: UV light, link studies, need to be energy efficient, ...]
+[TODO: summarize motivation (UV light, link studies, need to be energy efficient, ...)]
 
-## How to Run
-[summary, link to page]
+## Table of Contents
+**[[How to Run]]**:
+Modify the parameters in main.py, then run `python main.py`
 
-## [[Preprocessing]]
-[summary]
+**[[Preprocessing]]**:
+The input LiDAR scan is converted into two polygons, the "room" region and the "guard" region.
 
-## Algorithm
-[summary, link to page]
+**[[Algorithm]]**:
+[TODO: summary]
 
-## Results
-[summary, link to page]
+**[[Results]]**:
+[TODO: summary]
